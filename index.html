@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ead9ed">
+<title>Tejaswini & Hitesh | Wedding Invitation</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap');
+:root{--ink:#553a55;--plum:#744e76;--rose:#bd879e;--lilac:#ead9ed;--paper:#fff9fc;--gold:#b99a69}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#eadde9;color:var(--ink);font-family:Montserrat,Arial,sans-serif}button{font:inherit}
+.stage{min-height:100svh;display:none;position:relative;overflow:hidden}.stage.active{display:flex;animation:fade .9s ease both}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.cover{align-items:center;justify-content:center;padding:22px;background:radial-gradient(ellipse at 50% 38%,#fff8fc 0,#f5e5f0 48%,#d9bfdc 100%)}
+.cover:before,.cover:after{content:"";position:absolute;inset:13px;border:1px solid #c7a7c5;pointer-events:none}.cover:after{inset:19px;border-color:#fff9fc}
+.card{position:relative;width:min(440px,100%);min-height:min(820px,calc(100svh - 44px));border-radius:8px;overflow:hidden;background:linear-gradient(155deg,rgba(255,255,255,.65),rgba(239,216,235,.75)),radial-gradient(circle at 50% 20%,#fff,#ead5e8);box-shadow:0 22px 65px #79577840;border:1px solid #fff;display:flex;flex-direction:column;align-items:center;text-align:center;padding:35px 23px 28px}
+.floral{position:absolute;inset:0;pointer-events:none;opacity:.95;background-image:radial-gradient(ellipse at 4% 5%,#d6a4bd 0 2px,transparent 3px),radial-gradient(ellipse at 96% 8%,#d6a4bd 0 2px,transparent 3px),radial-gradient(ellipse at 6% 94%,#d6a4bd 0 2px,transparent 3px),radial-gradient(ellipse at 94% 94%,#d6a4bd 0 2px,transparent 3px)}
+.eyebrow{font-size:9px;letter-spacing:3px;text-transform:uppercase;color:#987596;margin-top:8px}.ganesh{font-family:serif;font-size:25px;color:#a17a9e;margin:18px 0 4px}.hindi{font-family:Georgia,serif;font-size:13px;letter-spacing:2px;color:#9b7899}
+.names{font-family:'Great Vibes',cursive;font-size:clamp(42px,10vw,60px);line-height:1.12;color:#765171;margin:17px 0 6px}.amp{font-size:.7em;color:#b58ba7}.date-line{font-family:'Cormorant Garamond',serif;font-size:16px;letter-spacing:1.5px;color:#775c77}
+.ribbon-area{position:relative;margin-top:auto;margin-bottom:22px;width:100%;height:145px;display:flex;align-items:center;justify-content:center}
+.ribbon{position:absolute;left:-10%;right:-10%;height:22px;top:67px;background:linear-gradient(#c58da9,#965d82 45%,#d7a9c0);box-shadow:0 5px 10px #6e456544}
+.bow{position:relative;width:126px;height:90px;filter:drop-shadow(0 8px 5px #6b426044);transition:transform .65s ease}
+.loop{position:absolute;top:13px;width:58px;height:42px;background:linear-gradient(135deg,#e7b9ce,#9a5c83);border:1px solid #f5d9e7}
+.loop.left{left:3px;border-radius:65% 18% 55% 28%;transform:rotate(25deg)}.loop.right{right:3px;border-radius:18% 65% 28% 55%;transform:rotate(-25deg)}
+.knot{position:absolute;left:50px;top:29px;width:27px;height:28px;background:linear-gradient(120deg,#f0c8d9,#915477);border-radius:8px}
+.tail{position:absolute;top:51px;width:27px;height:39px;background:linear-gradient(120deg,#dba9c1,#8d5278);clip-path:polygon(0 0,100% 0,85% 100%,48% 80%,10% 100%)}
+.tail.a{left:35px;transform:rotate(13deg)}.tail.b{right:35px;transform:rotate(-13deg)}
+.pull{position:absolute;bottom:0;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#805d7c;animation:pulse 1.8s infinite}
+@keyframes pulse{50%{opacity:.48;transform:translateY(3px)}}
+.open-btn{border:0;background:transparent;color:inherit;cursor:pointer;padding:0;display:flex;flex-direction:column;align-items:center}
+.open-btn:focus-visible{outline:2px solid var(--plum);outline-offset:7px}.open-btn:hover .bow{transform:scale(1.06)}
+.intro{background:#f6eaf2;align-items:center;justify-content:center;padding:18px}
+.intro-card{width:min(440px,100%);height:min(850px,calc(100svh - 36px));position:relative;border-radius:10px;overflow:hidden;background:#e7d3e7;box-shadow:0 20px 60px #67476540}
+.intro-card img{width:100%;height:100%;object-fit:cover;object-position:center 42%;display:block;animation:reveal 1.5s ease both}
+@keyframes reveal{from{transform:scale(1.08);opacity:.3}to{transform:scale(1);opacity:1}}
+.intro-shade{position:absolute;inset:0;background:linear-gradient(0deg,#39233b9c,transparent 42%,#fff3)}.intro-title{position:absolute;bottom:74px;left:15px;right:15px;text-align:center;color:white;text-shadow:0 2px 10px #38223b}
+.intro-title .script{font-family:'Great Vibes';font-size:48px;line-height:1.1}.intro-title p{font-size:10px;letter-spacing:3px;text-transform:uppercase;margin:8px}
+.continue{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);white-space:nowrap;border:1px solid #fff9;background:#fff2;color:white;border-radius:30px;padding:11px 22px;font-size:9px;letter-spacing:2px;text-transform:uppercase;cursor:pointer;backdrop-filter:blur(8px)}
+.invite{background:linear-gradient(145deg,#f8edf5,#ead9ed);justify-content:center;padding:26px 16px 90px}
+.invite-wrap{width:min(440px,100%);display:flex;flex-direction:column;gap:22px}
+.letter{background:#fff9fc;border:1px solid #d7bdd4;outline:1px solid #fff;outline-offset:5px;padding:31px 25px;text-align:center;box-shadow:0 12px 36px #7957781c;position:relative}
+.letter:before{content:"";position:absolute;inset:9px;border:1px solid #ead8e7;pointer-events:none}
+.smallcap{font-size:9px;letter-spacing:3px;text-transform:uppercase;color:#a17b9c}.letter h2{font-family:'Great Vibes';font-weight:400;font-size:39px;margin:12px 0;color:#795579}.letter p{font-family:'Cormorant Garamond',serif;font-size:18px;line-height:1.45;margin:12px 0}.letter .couple{font-family:'Great Vibes';font-size:31px;color:#875c81}.venue{font-family:Montserrat,sans-serif!important;font-size:11px!important;line-height:1.8!important;letter-spacing:.5px}
+.calendar-card{background:#fff9fc;border:1px solid #d9c1d8;padding:27px 22px;text-align:center;box-shadow:0 12px 36px #7957781c}
+.calendar-card h2{font-family:'Great Vibes';font-size:42px;font-weight:400;margin:0;color:#805a80}.monogram{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:linear-gradient(145deg,#c9a0bd,#865b85);color:white;font-family:'Great Vibes';font-size:23px;margin:12px auto 5px;box-shadow:0 4px 12px #8b608440}
+.month{font-family:'Cormorant Garamond';font-size:28px;color:#765474;margin:3px 0 15px}.calendar{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;max-width:310px;margin:0 auto}.calendar span{height:34px;display:grid;place-items:center;font-size:11px;color:#80677e}.calendar .dow{font-size:9px;color:#b28da9}.calendar .day{border-radius:50%}.calendar .heart{background:#a86f91;color:white;position:relative;box-shadow:0 3px 8px #a86f9140}.calendar .heart:after{content:"♥";position:absolute;font-size:8px;right:-2px;top:-4px;color:#a86f91}
+.addcal{display:inline-block;margin-top:17px;padding:10px 18px;border:1px solid #c9a9c4;border-radius:30px;color:#805a80;text-decoration:none;font-size:9px;letter-spacing:1.5px;text-transform:uppercase}
+.bottom-nav{position:fixed;z-index:5;bottom:13px;left:50%;transform:translateX(-50%);display:flex;gap:10px;align-items:center;background:#fff9fce8;border:1px solid #e2cfe0;border-radius:30px;padding:7px 12px;box-shadow:0 5px 20px #65466320;backdrop-filter:blur(10px)}
+.bottom-nav button{border:0;background:transparent;color:#805d7d;font-size:9px;letter-spacing:1px;padding:7px 9px;cursor:pointer}.music{border-left:1px solid #e3d2e1!important;font-size:14px!important}
+footer{text-align:center;font-family:'Great Vibes';font-size:24px;color:#9a7797;padding:5px 0 20px}
+@media(min-width:700px){.stage{padding:28px}.invite{padding-bottom:100px}.invite-wrap{width:440px}}
+@media(max-height:700px){.card{min-height:650px}.ribbon-area{margin-bottom:8px}.intro-card{height:calc(100svh - 28px)}}
+</style>
+</head>
+<body>
+<section class="stage cover active" id="cover">
+ <div class="card">
+  <div class="floral"></div>
+  <div class="eyebrow">Together with their families</div>
+  <div class="ganesh">❀</div><div class="hindi">A CELEBRATION OF LOVE</div>
+  <div class="names">Tejaswini <span class="amp">&</span><br>Hitesh</div>
+  <div class="date-line">03 · 02 · 2027 &nbsp; • &nbsp; NAGPUR</div>
+  <button class="open-btn" id="openInvitation" aria-label="Pull ribbon to open invitation">
+   <div class="ribbon-area"><div class="ribbon"></div><div class="bow"><i class="loop left"></i><i class="loop right"></i><i class="knot"></i><i class="tail a"></i><i class="tail b"></i></div><div class="pull">Pull the ribbon to open</div></div>
+  </button>
+  <div class="eyebrow" style="margin-top:0">Wedding invitation · 2027</div>
+ </div>
+</section>
+<section class="stage intro" id="intro">
+ <div class="intro-card">
+  <img src="assets/couple-illustration.png" alt="Romantic illustrated wedding portrait of a couple in lavender wedding attire">
+  <div class="intro-shade"></div>
+  <div class="intro-title"><div class="script">Tejaswini & Hitesh</div><p>Request the pleasure of your company</p></div>
+  <button class="continue" id="toInvite">Our invitation &nbsp; →</button>
+ </div>
+</section>
+<section class="stage invite" id="invite">
+ <div class="invite-wrap">
+  <article class="letter">
+   <div class="smallcap">With love and blessings</div>
+   <h2>Our invitation</h2>
+   <p>Dear family and friends,</p>
+   <p>With joyful hearts, we invite you to join us as we celebrate the beginning of our forever.</p>
+   <p class="couple">Tejaswini<br>&<br>Hitesh</p>
+   <p>request the honour of your presence<br>at their wedding ceremony.</p>
+   <p class="venue"><strong>WEDNESDAY · 3 FEBRUARY 2027</strong><br>6:00 PM onwards</p>
+   <p class="venue"><strong>THE GRAND ROYAL BANQUET HALL</strong><br>Kamthi Road, Nagpur</p>
+   <p style="font-family:'Great Vibes';font-size:24px;color:#9b7899">With warm regards</p>
+  </article>
+  <article class="calendar-card">
+   <div class="smallcap">Mark your calendar</div>
+   <h2>Save the date</h2>
+   <div class="monogram">T ♥ H</div>
+   <div class="month">February 2027</div>
+   <div class="calendar" id="calendar"></div>
+   <a class="addcal" id="addCalendar" download="Tejaswini-and-Hitesh-Wedding.ics">Add to calendar</a>
+  </article>
+  <footer>We can't wait to celebrate with you</footer>
+ </div>
+</section>
+<nav class="bottom-nav" id="nav" hidden aria-label="Invitation navigation">
+ <button id="navCover">COVER</button><button id="navInvite">INVITATION</button><button id="navDate">SAVE THE DATE</button><button class="music" id="musicToggle" aria-label="Toggle music">♫</button>
+</nav>
+<script>
+const stages=[...document.querySelectorAll('.stage')], nav=document.getElementById('nav');
+function show(id){stages.forEach(s=>s.classList.toggle('active',s.id===id));nav.hidden=id!=='invite';window.scrollTo({top:0,behavior:'smooth'});}
+document.getElementById('openInvitation').addEventListener('click',()=>{const b=document.querySelector('.bow');b.style.transform='translateY(-100px) scale(.5) rotate(-15deg)';setTimeout(()=>show('intro'),450)});
+document.getElementById('toInvite').addEventListener('click',()=>show('invite'));
+document.getElementById('navCover').addEventListener('click',()=>show('cover'));
+document.getElementById('navInvite').addEventListener('click',()=>show('invite'));
+document.getElementById('navDate').addEventListener('click',()=>document.querySelector('.calendar-card').scrollIntoView({behavior:'smooth',block:'center'}));
+const cal=document.getElementById('calendar'), weekdays=['Su','Mo','Tu','We','Th','Fr','Sa'];
+weekdays.forEach(x=>{let e=document.createElement('span');e.className='dow';e.textContent=x;cal.append(e)});
+const first=new Date(2027,1,1).getDay(), days=new Date(2027,2,0).getDate();
+for(let i=0;i<first;i++)cal.append(document.createElement('span'));
+for(let d=1;d<=days;d++){let e=document.createElement('span');e.className='day'+(d===3?' heart':'');e.textContent=d;cal.append(e)}
+const ics='BEGIN:VCALENDAR\\nVERSION:2.0\\nPRODID:-//Tejaswini and Hitesh//Wedding//EN\\nBEGIN:VEVENT\\nUID:tejaswini-hitesh-20270203@example.com\\nDTSTAMP:20270101T000000Z\\nDTSTART:20270203T123000Z\\nDTEND:20270203T153000Z\\nSUMMARY:Wedding of Tejaswini and Hitesh\\nLOCATION:THE GRAND ROYAL BANQUET HALL, Kamthi Road, Nagpur\\nDESCRIPTION:You are warmly invited to celebrate with Tejaswini and Hitesh.\\nEND:VEVENT\\nEND:VCALENDAR';
+document.getElementById('addCalendar').href=URL.createObjectURL(new Blob([ics],{type:'text/calendar'}));
+// A gentle, original synthesized chime motif; no copyrighted recording is embedded.
+let audioCtx=null, playing=false, timer=null, noteIndex=0;
+const notes=[523.25,659.25,783.99,659.25,587.33,698.46,880,698.46];
+function playNote(){if(!playing||!audioCtx)return;const osc=audioCtx.createOscillator(),gain=audioCtx.createGain();osc.type='sine';osc.frequency.value=notes[noteIndex++%notes.length];gain.gain.setValueAtTime(.0001,audioCtx.currentTime);gain.gain.exponentialRampToValueAtTime(.035,audioCtx.currentTime+.08);gain.gain.exponentialRampToValueAtTime(.0001,audioCtx.currentTime+.8);osc.connect(gain);gain.connect(audioCtx.destination);osc.start();osc.stop(audioCtx.currentTime+.85)}
+document.getElementById('musicToggle').addEventListener('click',async e=>{if(!audioCtx)audioCtx=new (window.AudioContext||window.webkitAudioContext)();if(audioCtx.state==='suspended')await audioCtx.resume();playing=!playing;e.currentTarget.textContent=playing?'♫ On':'♫';if(playing){playNote();timer=setInterval(playNote,950)}else clearInterval(timer)});
+</script>
+</body>
+</html>
